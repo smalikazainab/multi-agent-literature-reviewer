@@ -1,0 +1,58 @@
+{
+  "critic_model": "openai/gpt-oss-20b",
+  "unparsed": 0,
+  "mean_critic_latency_s": 5.53,
+  "overall": {
+    "n": 40,
+    "tp": 17,
+    "fp": 1,
+    "fn": 4,
+    "tn": 18,
+    "accuracy": 0.875,
+    "precision": 0.944,
+    "recall": 0.81,
+    "f1": 0.872
+  },
+  "strict": {
+    "n": 20,
+    "tp": 0,
+    "fp": 1,
+    "fn": 2,
+    "tn": 17,
+    "accuracy": 0.85,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0
+  },
+  "elaborate": {
+    "n": 20,
+    "tp": 17,
+    "fp": 0,
+    "fn": 2,
+    "tn": 1,
+    "accuracy": 0.9,
+    "precision": 1.0,
+    "recall": 0.895,
+    "f1": 0.944
+  },
+  "hallucination_rate": {
+    "strict": {
+      "single_agent": 0.1,
+      "after_critic": 0.105,
+      "summaries_kept": 19,
+      "summaries_total": 20
+    },
+    "elaborate": {
+      "single_agent": 0.95,
+      "after_critic": 0.667,
+      "summaries_kept": 3,
+      "summaries_total": 20
+    },
+    "all": {
+      "single_agent": 0.525,
+      "after_critic": 0.182,
+      "summaries_kept": 22,
+      "summaries_total": 40
+    }
+  }
+}
