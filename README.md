@@ -1,4 +1,4 @@
-[README_project2.md](https://github.com/user-attachments/files/36809613/README_project2.md)
+
 # Multi-Agent Literature Reviewer (LangGraph + Groq)
 
 A small multi-agent pipeline that retrieves papers from ArXiv, summarizes each abstract, and uses a **critic agent** to check every summary against its abstract for unsupported claims. The focus of this repo is the **evaluation**: how well does the critic catch hallucinations, and what does it cost in latency and tokens?
